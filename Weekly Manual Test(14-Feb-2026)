@@ -1,0 +1,105 @@
+1. State Transition Technique 
+
+State Transition Testing is a testing method used to check how a system behaves when it changes from one condition (state) 
+to another based on user actions or inputs. Every application works differently depending on its current state.
+For example, in a login system:
+    User enters correct password → Login successful.
+    User enters wrong password multiple times → Account gets locked.
+    This technique helps testers verify both valid and invalid changes between states.
+
+Uses:
+Login pages
+ATM machines
+Online transactions
+Workflow-based systems
+
+Advantages
+  Useful for workflow-based applications.
+  Detects invalid state changes.
+  Improves system behavior validation.
+
+2. White Box Testing Techniques (5 Marks)
+
+White Box Testing is a type of testing where the tester checks the internal code structure and program logic. The tester needs programming knowledge because testing is done based on how the code works internally.
+Techniques:
+     Statement Coverage: Ensures every line of code runs at least once.
+     Branch Coverage: Tests all decision outcomes like true and false conditions.
+     Path Coverage: Checks different execution paths in the program.
+     Condition Coverage: Verifies each condition separately.
+     Loop Testing: Tests loops with zero, one, and multiple executions.
+     This testing improves code quality and helps find logical mistakes early.
+Benefits:
+          Improves code quality.
+          Finds logical errors early.
+          Ensures better test coverage.
+
+3. Advantages and Disadvantages of Experience-Based Testing 
+
+Experience-Based Testing depends mainly on the tester’s past experience, knowledge, and intuition instead of detailed test cases.
+
+Advantages
+Faster testing process.
+Helps find unexpected defects.
+Useful when requirements are unclear.
+Requires less documentation.
+
+Disadvantages
+Results depend on tester skill level.
+Difficult to repeat the same testing.
+Test coverage cannot be measured properly.
+Not suitable for beginners.
+
+4. Defect Lifecycle with Flow Diagram 
+
+Defect Lifecycle explains the stages a bug goes through from the time it is found until it is fixed and closed.
+
+Stages:
+New – Tester finds a defect.
+Assigned – Given to developer.
+Open – Developer works on fixing it.
+Fixed – Issue corrected.
+Retest – Tester checks again.
+Closed – Defect resolved.
+Reopened – Problem still exists.
+
+New → Assigned → Open → Fixed → Retest → Closed
+                     ↓
+                  Reopened
+This process helps track defects properly during software development.
+Rejected/Deferred – Not valid or postponed.
+
+5. Test Metrics, Test Estimation and Test Pyramid 
+
+A. Test Metrics
+         Test Metrics are measurements used to understand testing progress and software quality.
+Examples:
+Number of test cases executed
+Number of defects found
+Test coverage percentage
+Defect leakage
+                 Metrics help teams monitor performance and improve testing effectiveness.
+
+B. Test Estimation
+            Test Estimation is the process of predicting how much time, effort, and resources are needed to complete testing activities.
+
+It depends on:
+Project size
+Complexity
+Team experience
+Risk involved
+             Proper estimation helps complete testing within deadlines.
+
+C. Test Pyramid
+
+Test Pyramid shows how testing should be distributed across different levels.
+
+        UI Testing (Few)
+       ------------------
+        API Testing
+      --------------------
+        Unit Testing (More)
+
+Unit Tests: Maximum number, fast execution.
+API/Integration Tests: Moderate number.
+UI Tests: Minimum but important.
+            This structure makes testing faster and more efficient.
